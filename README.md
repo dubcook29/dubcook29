@@ -8,7 +8,7 @@ In the future, I will exchange technical ideas with like-minded friends on GitHu
 
 I can:
 
-- Programming in Golang, Python, PHP, JavaScript, and TypeScript (not an expert).
+- Programming in Golang, Python, PHP, JavaScript, and TypeScript (while I wouldn’t call myself an expert, thanks to "vibe coding").
 
 - Capable of performing penetration testing, code auditing, tool development, office security, ~~cloud security~~, and other related tasks.
 
