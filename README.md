@@ -22,9 +22,7 @@ I can:
 
 ***
 
-What I'm currently doing (outside of work hours):
-
-> This is also my to-do list for 2026. 😊
+What I'm currently doing:
 
 - I'm researching and developing a tool to assist penetration testing, which I call "Practical Penetration Testing Intelligent Assistant." It utilizes LLM to help penetration testing engineers complete tasks. It can also automate some penetration testing tasks ([`suitcase-butler`](https://github.com/dubcook29/suitcase-butler) is an experimental demo validating the automation capabilities). I hope to see it on GitHub in 2026.
 
